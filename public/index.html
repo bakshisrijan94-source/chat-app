@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login" class="center">
+    <div class="card">
+        <h2>Join Chat</h2>
+        <input id="username" placeholder="Enter your name" />
+        <input id="room" placeholder="Enter room name" />
+        <button onclick="joinChat()">Join Chat</button>
+    </div>
+</div>
+
+<div id="chat" style="display:none;" class="chat-container">
+
+    <div class="sidebar">
+        <h3 id="roomTitle"></h3>
+        <h4>Online Users</h4>
+        <ul id="users"></ul>
+    </div>
+
+    <div class="chat-area">
+        <ul id="messages"></ul>
+        <p id="typing"></p>
+
+        <div class="input-area">
+            <input id="messageInput" placeholder="Type a message..." />
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
